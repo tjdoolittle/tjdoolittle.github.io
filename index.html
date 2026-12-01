@@ -51,33 +51,63 @@ try {
 
     <ul class="grid" aria-labelledby="projects">
 
-      <!-- Tax Mileage Tracker -->
+      <!-- Calendar Punchlist (source: github.com/tjdoolittle/calendar-punchlist) -->
       <li class="card">
         <figure class="card-visual">
-          <img src="assets/mileage-log.png" alt="Three iPhone screens of Tax Mileage Tracker: reviewing a detected drive, the year's business miles on a highway-sign odometer with drives to review, and dark mode with a drive being tracked." loading="lazy">
-          <figcaption class="visual-caption">Every business drive, logged by GPS, with the IRS deduction added up.</figcaption>
+          <img src="assets/punchlist.png" alt="Calendar Punchlist on a phone: a prewire job with a gate code, checked-off tasks from the event notes, and standard prewire steps, with labels explaining where each comes from." loading="lazy">
+          <figcaption class="visual-caption">The job calendar, as a checklist on every tech's phone.</figcaption>
         </figure>
         <div class="card-head">
-          <h3 class="card-title">Tax Mileage Tracker</h3>
+          <h3 class="card-title">Calendar Punchlist</h3>
           <span class="chip chip-live">Live</span>
         </div>
         <p class="card-body">
-          A business mileage tracker for iPhone and Android. It notices when you start driving,
-          measures the trip with GPS, and adds it to your log for one-tap Business or Personal.
-          Each trip uses the IRS rate for the day it was driven, and a PDF tax report has the
-          totals, Schedule C vehicle miles, and parking and tolls for your tax preparer.
-          No account, no server: trips stay on the phone.
+          A free, open source Google Apps Script that turns a shared Google Calendar into a daily
+          punchlist for each technician. The tech's tag in the event title (or their invite) puts the
+          job on their tab, each line of the notes becomes a checkbox, and keywords like "Prewire" add
+          your standard steps. Techs, checklists and settings live in a Google Sheet, and every
+          check-off is logged there. Built for the install techs at an AV and home automation company.
+          No server and no subscription: it runs inside your own Google account.
         </p>
         <ul class="tags">
-          <li>Kotlin</li>
-          <li>Swift</li>
-          <li>GPS</li>
-          <li>PWA</li>
+          <li>Google Apps Script</li>
+          <li>JavaScript</li>
+          <li>Google Calendar</li>
+          <li>Open source</li>
         </ul>
         <div class="card-links">
-          <a class="link-primary" href="https://apps.apple.com/us/app/tax-mileage-tracker/id6829102290">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.tjdoolittle.mileagelog">Google Play</a>
-          <a href="mileage-log/">Web version</a>
+          <a class="link-primary" href="punchlist/">Overview</a>
+          <a href="punchlist/demo/">Demo</a>
+          <a href="https://docs.google.com/spreadsheets/d/119DZ1dY1v_5QpD0J1tNDg1fYo8OGmFG38Dh2mZ8dtzE/copy">Get the template</a>
+          <a href="https://github.com/tjdoolittle/calendar-punchlist">GitHub</a>
+        </div>
+      </li>
+
+      <!-- Home Schematic Designer -->
+      <li class="card">
+        <figure class="card-visual">
+          <img src="assets/home-schematic.png" alt="The schematic canvas showing devices (modems, routers, switches, power conditioners, speakers) with typed ports and orthogonal cable routing between them." loading="lazy">
+          <figcaption class="visual-caption">Draw home wiring with typed ports (HDMI, XLR, RJ45, power, etc.) and route cables orthogonally.</figcaption>
+        </figure>
+        <div class="card-head">
+          <h3 class="card-title">Home Schematic Designer</h3>
+          <span class="chip chip-live">Live</span>
+        </div>
+        <p class="card-body">
+          A canvas for drawing home A/V and network wiring. Devices carry typed ports —
+          HDMI, XLR, RJ45, coax, optical, RCA, TRS, speaker wire, IEC and NEMA power —
+          and cables route orthogonally between them. Import a photo of a device, place
+          its ports, and save it as a reusable part.
+        </p>
+        <ul class="tags">
+          <li>React 19</li>
+          <li>TypeScript</li>
+          <li>React Flow</li>
+          <li>Zustand</li>
+          <li>Vite</li>
+        </ul>
+        <div class="card-links">
+          <a class="link-primary" href="https://home-schematic-designer.vercel.app">Open app</a>
         </div>
       </li>
 
@@ -119,36 +149,55 @@ try {
         </div>
       </li>
 
-      <!-- Calendar Punchlist (source: github.com/tjdoolittle/calendar-punchlist) -->
+      <!-- Tax Mileage Tracker -->
       <li class="card">
         <figure class="card-visual">
-          <img src="assets/punchlist.png" alt="Calendar Punchlist on a phone: a prewire job with a gate code, checked-off tasks from the event notes, and standard prewire steps, with labels explaining where each comes from." loading="lazy">
-          <figcaption class="visual-caption">The job calendar, as a checklist on every tech's phone.</figcaption>
+          <img src="assets/mileage-log.png" alt="Three iPhone screens of Tax Mileage Tracker: reviewing a detected drive, the year's business miles on a highway-sign odometer with drives to review, and dark mode with a drive being tracked." loading="lazy">
+          <figcaption class="visual-caption">Every business drive, logged by GPS, with the IRS deduction added up.</figcaption>
         </figure>
         <div class="card-head">
-          <h3 class="card-title">Calendar Punchlist</h3>
+          <h3 class="card-title">Tax Mileage Tracker</h3>
           <span class="chip chip-live">Live</span>
         </div>
         <p class="card-body">
-          A free, open source Google Apps Script that turns a shared Google Calendar into a daily
-          punchlist for each technician. The tech's tag in the event title (or their invite) puts the
-          job on their tab, each line of the notes becomes a checkbox, and keywords like "Prewire" add
-          your standard steps. Techs, checklists and settings live in a Google Sheet, and every
-          check-off is logged there. Built for the install techs at an AV and home automation company.
-          No server and no subscription: it runs inside your own Google account.
+          A business mileage tracker for iPhone and Android. It notices when you start driving,
+          measures the trip with GPS, and adds it to your log for one-tap Business or Personal.
+          Each trip uses the IRS rate for the day it was driven, and a PDF tax report has the
+          totals, Schedule C vehicle miles, and parking and tolls for your tax preparer.
+          No account, no server: trips stay on the phone.
         </p>
         <ul class="tags">
-          <li>Google Apps Script</li>
-          <li>JavaScript</li>
-          <li>Google Calendar</li>
-          <li>Open source</li>
+          <li>Kotlin</li>
+          <li>Swift</li>
+          <li>GPS</li>
+          <li>PWA</li>
         </ul>
         <div class="card-links">
-          <a class="link-primary" href="punchlist/">Overview</a>
-          <a href="punchlist/demo/">Demo</a>
-          <a href="https://docs.google.com/spreadsheets/d/119DZ1dY1v_5QpD0J1tNDg1fYo8OGmFG38Dh2mZ8dtzE/copy">Get the template</a>
-          <a href="https://github.com/tjdoolittle/calendar-punchlist">GitHub</a>
+          <a class="link-primary" href="https://apps.apple.com/us/app/tax-mileage-tracker/id6829102290">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.tjdoolittle.mileagelog">Google Play</a>
+          <a href="mileage-log/">Web version</a>
         </div>
+      </li>
+
+      <!-- Savannah Permit Leads -->
+      <li class="card">
+        <div class="card-head">
+          <h3 class="card-title">Savannah Permit Leads</h3>
+          <span class="chip">Tool</span>
+        </div>
+        <p class="card-body">
+          Pulls the City of Savannah's daily building-inspection list and turns it into
+          contractor lead data. It calls the same public JSON API the eTRAC permit portal
+          uses — no browser automation — then enriches each permit with architect, owner,
+          and general-contractor contacts via a headless OAuth PKCE login. Flask UI for
+          browsing, CSV for everything else.
+        </p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>Flask</li>
+          <li>OAuth PKCE</li>
+          <li>Data scraping</li>
+        </ul>
       </li>
 
       <!-- Verse & Advocate -->
@@ -178,158 +227,50 @@ try {
         </div>
       </li>
 
-      <!-- Home Schematic Designer -->
+
+      <!--
+        Graphify — the graph itself is a static file on this same Pages account
+        (tjdoolittle/Graphify), so "Explore the graph" is a plain link. It is not
+        iframed here: the view runs a force simulation over 974 nodes and would
+        cost every homepage visitor that work whether they scrolled to it or not.
+      -->
       <li class="card">
-        <figure class="card-visual">
-          <img src="assets/home-schematic.png" alt="The schematic canvas showing devices (modems, routers, switches, power conditioners, speakers) with typed ports and orthogonal cable routing between them." loading="lazy">
-          <figcaption class="visual-caption">Draw home wiring with typed ports (HDMI, XLR, RJ45, power, etc.) and route cables orthogonally.</figcaption>
-        </figure>
+        <div class="card-visual logo-plate">
+          <img src="assets/graphify-logo.svg"
+               alt="Graphify wordmark — a five-node graph beside the word Graphify"
+               width="260" height="64" loading="lazy">
+        </div>
         <div class="card-head">
-          <h3 class="card-title">Home Schematic Designer</h3>
+          <h3 class="card-title">Graphify</h3>
           <span class="chip chip-live">Live</span>
         </div>
         <p class="card-body">
-          A canvas for drawing home A/V and network wiring. Devices carry typed ports —
-          HDMI, XLR, RJ45, coax, optical, RCA, TRS, speaker wire, IEC and NEMA power —
-          and cables route orthogonally between them. Import a photo of a device, place
-          its ports, and save it as a reusable part.
+          A browsable knowledge graph of nine of my repos, built with the open-source
+          Graphify tool. It parses every file locally with AST extraction — no embeddings
+          and no vector store — then clusters the result into named communities.
         </p>
-        <ul class="tags">
-          <li>React 19</li>
-          <li>TypeScript</li>
-          <li>React Flow</li>
-          <li>Zustand</li>
-          <li>Vite</li>
-        </ul>
-        <div class="card-links">
-          <a class="link-primary" href="https://home-schematic-designer.vercel.app">Open app</a>
-        </div>
-      </li>
-
-      <!-- Savannah Permit Leads -->
-      <li class="card">
-        <div class="card-head">
-          <h3 class="card-title">Savannah Permit Leads</h3>
-          <span class="chip">Tool</span>
-        </div>
         <p class="card-body">
-          Pulls the City of Savannah's daily building-inspection list and turns it into
-          contractor lead data. It calls the same public JSON API the eTRAC permit portal
-          uses — no browser automation — then enriches each permit with architect, owner,
-          and general-contractor contacts via a headless OAuth PKCE login. Flask UI for
-          browsing, CSV for everything else.
+          <strong>Why it saves tokens.</strong> Asking an AI assistant "what reaches this
+          function?" normally means reading a dozen files to re-derive relationships it
+          forgets by the next session. The graph indexes them once, so the same question
+          becomes a traversal that returns a focused subgraph instead of whole files. The
+          clustered view alone folds 10,368 symbols into 974 labelled groups — the cost is
+          paid at build time and amortized across every conversation after it.
         </p>
+        <ul class="stat-strip">
+          <li><b>10,368</b><span>Symbols</span></li>
+          <li><b>16,485</b><span>Edges</span></li>
+          <li><b>974</b><span>Communities</span></li>
+        </ul>
         <ul class="tags">
           <li>Python</li>
-          <li>Flask</li>
-          <li>OAuth PKCE</li>
-          <li>Data scraping</li>
-        </ul>
-      </li>
-
-      <!-- Bottom of the Sea -->
-      <li class="card">
-        <figure class="card-visual">
-          <img src="assets/bottom-of-sea.png" alt="The arcade game in progress showing a submarine navigating through starfish and sea cucumbers at 1613 meters depth." loading="lazy">
-          <figcaption class="visual-caption">Steer a submarine to the Titanic wreck — depth is your score, three lives to go as deep as you can.</figcaption>
-        </figure>
-        <div class="card-head">
-          <h3 class="card-title">Bottom of the Sea</h3>
-          <span class="chip chip-live">Live</span>
-        </div>
-        <p class="card-body">
-          An arcade dive to the Titanic wreck at 3,800 metres. Steer a submarine down
-          through fish, sea cucumbers and starfish on three lives; depth is your score.
-          One HTML file, canvas rendering, no dependencies.
-        </p>
-        <ul class="tags">
-          <li>HTML Canvas</li>
-          <li>Vanilla JS</li>
-          <li>Single file</li>
+          <li>AST parsing</li>
+          <li>Community detection</li>
+          <li>Knowledge graph</li>
         </ul>
         <div class="card-links">
-          <a class="link-primary" href="https://tjdoolittle.github.io/BottomOfTheSea/">Play</a>
-        </div>
-      </li>
-
-      <!-- Can I Pet That Dog? -->
-      <li class="card">
-        <figure class="card-visual">
-          <img src="assets/can-i-pet-that-dog.png" alt="The game in progress: a cartoon hand rubbing a golden retriever at a wooden fence while a panda, another retriever and a timber wolf wait beside it, score 1500." loading="lazy">
-          <figcaption class="visual-caption">Rub the dogs for points. Pet a wolf or a bear and it takes your hand.</figcaption>
-        </figure>
-        <div class="card-head">
-          <h3 class="card-title">Can I Pet That Dog?</h3>
-          <span class="chip chip-live">Live</span>
-        </div>
-        <p class="card-body">
-          A browser game built on the "Can I pet that dawg?" meme. Animals walk up to a
-          fence; rub or triple-click the dogs, and read every face first, because the wolves
-          and bears bite. The Husky and the Gray Wolf look a lot alike. Every animal is drawn
-          in code, and the forest ambience and growls are synthesized with the Web Audio API.
-        </p>
-        <ul class="tags">
-          <li>HTML Canvas</li>
-          <li>Web Audio</li>
-          <li>Vanilla JS</li>
-          <li>Single file</li>
-        </ul>
-        <div class="card-links">
-          <a class="link-primary" href="https://tjdoolittle.github.io/can-i-pet-that-dog/">Play</a>
-        </div>
-      </li>
-
-      <!-- Aye Buddy -->
-      <li class="card">
-        <figure class="card-visual">
-          <img src="assets/aye-buddy.png" alt="First-person view in a brick hallway: a hockey stick in hand, a downed red-cap zombie on the ice, and SORRY BUDDY across the screen." loading="lazy">
-          <figcaption class="visual-caption">Clear waves of red-hat zombies with a hockey stick, ice skates and Maple Lager Molotovs.</figcaption>
-        </figure>
-        <div class="card-head">
-          <h3 class="card-title">Aye Buddy</h3>
-          <span class="chip chip-live">Live</span>
-        </div>
-        <p class="card-body">
-          A Doom-style shooter on a raycasting engine written from scratch. One Canadian
-          holds the rink against waves of red-hat zombies. The stick snaps after 50 hits and
-          the skates dull with every slash, so you have to skate for spare gear. Every kill
-          gets a "Sorry buddy." All sprites and textures are drawn in code.
-        </p>
-        <ul class="tags">
-          <li>Raycasting</li>
-          <li>HTML Canvas</li>
-          <li>Web Audio</li>
-          <li>Single file</li>
-        </ul>
-        <div class="card-links">
-          <a class="link-primary" href="https://tjdoolittle.github.io/aye-buddy/">Play</a>
-        </div>
-      </li>
-
-      <!-- Fry Hard -->
-      <li class="card">
-        <figure class="card-visual">
-          <img src="assets/fry-hard.png" alt="A cartoon turkey gliding over a farm in autumn, past corn on wooden platforms, a pilgrim on patrol and a hound, under an orange afternoon sky." loading="lazy">
-          <figcaption class="visual-caption">Get the turkey to the deep fryer. Touch a pilgrim and it is over.</figcaption>
-        </figure>
-        <div class="card-head">
-          <h3 class="card-title">Fry Hard</h3>
-          <span class="chip chip-live">Live</span>
-        </div>
-        <p class="card-body">
-          A Thanksgiving platformer in the spirit of Super Mario and Donkey Kong. One turkey
-          runs, flaps and glides across six worlds, from a pumpkin patch to the Mayflower docks
-          to a feast hall, dodging pilgrims, hounds, blunderbusses and rolling pumpkins to reach
-          the fryer. Shaded sprites, parallax scenes and sound are all generated in code.
-        </p>
-        <ul class="tags">
-          <li>HTML Canvas</li>
-          <li>Web Audio</li>
-          <li>Vanilla JS</li>
-          <li>Single file</li>
-        </ul>
-        <div class="card-links">
-          <a class="link-primary" href="https://tjdoolittle.github.io/fry-hard/">Play</a>
+          <a class="link-primary" href="https://tjdoolittle.github.io/Graphify/graph.html" target="_blank" rel="noopener">Explore the graph</a>
+          <a href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener">Graphify source</a>
         </div>
       </li>
 
@@ -426,51 +367,6 @@ try {
         </div>
       </li>
 
-      <!--
-        Graphify — the graph itself is a static file on this same Pages account
-        (tjdoolittle/Graphify), so "Explore the graph" is a plain link. It is not
-        iframed here: the view runs a force simulation over 974 nodes and would
-        cost every homepage visitor that work whether they scrolled to it or not.
-      -->
-      <li class="card">
-        <div class="card-visual logo-plate">
-          <img src="assets/graphify-logo.svg"
-               alt="Graphify wordmark — a five-node graph beside the word Graphify"
-               width="260" height="64" loading="lazy">
-        </div>
-        <div class="card-head">
-          <h3 class="card-title">Graphify</h3>
-          <span class="chip chip-live">Live</span>
-        </div>
-        <p class="card-body">
-          A browsable knowledge graph of nine of my repos, built with the open-source
-          Graphify tool. It parses every file locally with AST extraction — no embeddings
-          and no vector store — then clusters the result into named communities.
-        </p>
-        <p class="card-body">
-          <strong>Why it saves tokens.</strong> Asking an AI assistant "what reaches this
-          function?" normally means reading a dozen files to re-derive relationships it
-          forgets by the next session. The graph indexes them once, so the same question
-          becomes a traversal that returns a focused subgraph instead of whole files. The
-          clustered view alone folds 10,368 symbols into 974 labelled groups — the cost is
-          paid at build time and amortized across every conversation after it.
-        </p>
-        <ul class="stat-strip">
-          <li><b>10,368</b><span>Symbols</span></li>
-          <li><b>16,485</b><span>Edges</span></li>
-          <li><b>974</b><span>Communities</span></li>
-        </ul>
-        <ul class="tags">
-          <li>Python</li>
-          <li>AST parsing</li>
-          <li>Community detection</li>
-          <li>Knowledge graph</li>
-        </ul>
-        <div class="card-links">
-          <a class="link-primary" href="https://tjdoolittle.github.io/Graphify/graph.html" target="_blank" rel="noopener">Explore the graph</a>
-          <a href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener">Graphify source</a>
-        </div>
-      </li>
 
       <!--
         Hi-Fi Leads — full-width feature card with a click-to-load live demo.
@@ -554,6 +450,118 @@ try {
         Résumé available on request — <a href="mailto:doolittle.thomas@gmail.com">get in touch</a>.
       </p>
     </section>
+
+    <h2 class="section-heading" id="games">Games</h2>
+
+    <ul class="grid" aria-labelledby="games">
+
+      <!-- Fry Hard -->
+      <li class="card">
+        <figure class="card-visual">
+          <img src="assets/fry-hard.png" alt="A cartoon turkey gliding over a farm in autumn, past corn on wooden platforms, a pilgrim on patrol and a hound, under an orange afternoon sky." loading="lazy">
+          <figcaption class="visual-caption">Get the turkey to the deep fryer. Touch a pilgrim and it is over.</figcaption>
+        </figure>
+        <div class="card-head">
+          <h3 class="card-title">Fry Hard</h3>
+          <span class="chip chip-live">Live</span>
+        </div>
+        <p class="card-body">
+          A Thanksgiving platformer in the spirit of Super Mario and Donkey Kong. One turkey
+          runs, flaps and glides across six worlds, from a pumpkin patch to the Mayflower docks
+          to a feast hall, dodging pilgrims, hounds, blunderbusses and rolling pumpkins to reach
+          the fryer. Shaded sprites, parallax scenes and sound are all generated in code.
+        </p>
+        <ul class="tags">
+          <li>HTML Canvas</li>
+          <li>Web Audio</li>
+          <li>Vanilla JS</li>
+          <li>Single file</li>
+        </ul>
+        <div class="card-links">
+          <a class="link-primary" href="https://tjdoolittle.github.io/fry-hard/">Play</a>
+        </div>
+      </li>
+
+      <!-- Aye Buddy -->
+      <li class="card">
+        <figure class="card-visual">
+          <img src="assets/aye-buddy.png" alt="First-person view in a brick hallway: a hockey stick in hand, a downed red-cap zombie on the ice, and SORRY BUDDY across the screen." loading="lazy">
+          <figcaption class="visual-caption">Clear waves of red-hat zombies with a hockey stick, ice skates and Maple Lager Molotovs.</figcaption>
+        </figure>
+        <div class="card-head">
+          <h3 class="card-title">Aye Buddy</h3>
+          <span class="chip chip-live">Live</span>
+        </div>
+        <p class="card-body">
+          A Doom-style shooter on a raycasting engine written from scratch. One Canadian
+          holds the rink against waves of red-hat zombies. The stick snaps after 50 hits and
+          the skates dull with every slash, so you have to skate for spare gear. Every kill
+          gets a "Sorry buddy." All sprites and textures are drawn in code.
+        </p>
+        <ul class="tags">
+          <li>Raycasting</li>
+          <li>HTML Canvas</li>
+          <li>Web Audio</li>
+          <li>Single file</li>
+        </ul>
+        <div class="card-links">
+          <a class="link-primary" href="https://tjdoolittle.github.io/aye-buddy/">Play</a>
+        </div>
+      </li>
+
+      <!-- Can I Pet That Dog? -->
+      <li class="card">
+        <figure class="card-visual">
+          <img src="assets/can-i-pet-that-dog.png" alt="The game in progress: a cartoon hand rubbing a golden retriever at a wooden fence while a panda, another retriever and a timber wolf wait beside it, score 1500." loading="lazy">
+          <figcaption class="visual-caption">Rub the dogs for points. Pet a wolf or a bear and it takes your hand.</figcaption>
+        </figure>
+        <div class="card-head">
+          <h3 class="card-title">Can I Pet That Dog?</h3>
+          <span class="chip chip-live">Live</span>
+        </div>
+        <p class="card-body">
+          A browser game built on the "Can I pet that dawg?" meme. Animals walk up to a
+          fence; rub or triple-click the dogs, and read every face first, because the wolves
+          and bears bite. The Husky and the Gray Wolf look a lot alike. Every animal is drawn
+          in code, and the forest ambience and growls are synthesized with the Web Audio API.
+        </p>
+        <ul class="tags">
+          <li>HTML Canvas</li>
+          <li>Web Audio</li>
+          <li>Vanilla JS</li>
+          <li>Single file</li>
+        </ul>
+        <div class="card-links">
+          <a class="link-primary" href="https://tjdoolittle.github.io/can-i-pet-that-dog/">Play</a>
+        </div>
+      </li>
+
+      <!-- Bottom of the Sea -->
+      <li class="card">
+        <figure class="card-visual">
+          <img src="assets/bottom-of-sea.png" alt="The arcade game in progress showing a submarine navigating through starfish and sea cucumbers at 1613 meters depth." loading="lazy">
+          <figcaption class="visual-caption">Steer a submarine to the Titanic wreck — depth is your score, three lives to go as deep as you can.</figcaption>
+        </figure>
+        <div class="card-head">
+          <h3 class="card-title">Bottom of the Sea</h3>
+          <span class="chip chip-live">Live</span>
+        </div>
+        <p class="card-body">
+          An arcade dive to the Titanic wreck at 3,800 metres. Steer a submarine down
+          through fish, sea cucumbers and starfish on three lives; depth is your score.
+          One HTML file, canvas rendering, no dependencies.
+        </p>
+        <ul class="tags">
+          <li>HTML Canvas</li>
+          <li>Vanilla JS</li>
+          <li>Single file</li>
+        </ul>
+        <div class="card-links">
+          <a class="link-primary" href="https://tjdoolittle.github.io/BottomOfTheSea/">Play</a>
+        </div>
+      </li>
+
+    </ul>
   </main>
 
   <footer>
